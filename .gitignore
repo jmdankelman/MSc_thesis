@@ -1,0 +1,6 @@
+*.mp4
+*.png
+
+Convert_ipynb_to_jl.py
+JuliaFormatter.toml
+/Mantis_examples/Burgers/Burgers_2D_GTBSplineSpace.ipynb
