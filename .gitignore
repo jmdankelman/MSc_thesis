@@ -4,3 +4,4 @@
 Convert_ipynb_to_jl.py
 JuliaFormatter.toml
 /Mantis_examples/Burgers/Burgers_2D_GTBSplineSpace.ipynb
+/Mantis_examples/Convection-diffusion/Convection-diffusion_2D.jl
